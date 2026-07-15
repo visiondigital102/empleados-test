@@ -1,0 +1,5 @@
+{
+  "roots": ["."],
+  "testMatch": ["**/*.test.js"],
+  "testPathIgnorePatterns": ["/node_modules/", "/frontend/"]
+}
